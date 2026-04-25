@@ -1,0 +1,50 @@
+{
+  "name": "bobby-verifier-node",
+  "version": "0.0.1",
+  "description": "Agents promise. Bobby verifies. Keepers execute. Standalone verification node for AI agent intents on OKX X Layer.",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src test --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai-agents",
+    "verification",
+    "okx",
+    "x-layer",
+    "eip712",
+    "mcp",
+    "p2p",
+    "axl",
+    "ethglobal",
+    "openagents"
+  ],
+  "author": "anthonysurfermx",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anthonysurfermx/bobby-verifier-node.git"
+  },
+  "homepage": "https://github.com/anthonysurfermx/bobby-verifier-node",
+  "bugs": {
+    "url": "https://github.com/anthonysurfermx/bobby-verifier-node/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
